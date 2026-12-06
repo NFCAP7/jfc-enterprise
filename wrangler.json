@@ -1,0 +1,16 @@
+{
+  "name": "jfc-enterprise",
+  "main": "dist/server/index.js",
+  "compatibility_date": "2025-01-01",
+  "build": {
+    "command": "python3 scripts/build.py"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "jfc-introductions",
+      "database_id": "REPLACE_WITH_YOUR_DATABASE_ID",
+      "migrations_dir": "drizzle"
+    }
+  ]
+}
